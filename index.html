@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subha Sree M | Portfolio</title>
+    <meta name="description" content="Professional portfolio of Subha Sree, showcasing skills, education, projects, leadership, and achievements." />
+    <meta name="keywords" content="Subha Sree, Portfolio, Java Developer, Web Developer, Resume, Projects" />
+    <meta name="author" content="Subha Sree" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="loader">
+      <div class="loader-circle"></div>
+    </div>
+
+    <div id="progress-bar"></div>
+
+    <header id="header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo"><span>SUBHA</span> SREE M</a>
+        <ul class="nav-menu">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="index.html#education">Education</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="achievement.html">Achievements</a></li>
+          <li><a href="sports.html">Sports</a></li>
+          <li><a href="leadership.html">Leadership</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+          <button id="theme-toggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+          <button class="menu-btn" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-bg" aria-hidden="true">
+          <span class="blob b1"></span>
+          <span class="blob b2"></span>
+          <span class="blob b3"></span>
+          <span class="blob b4"></span>
+        </div>
+
+        <div class="container hero-container">
+          <div class="hero-content fade-up">
+            <p class="eyebrow">Hello, I’m</p>
+            <h1>Subha Sree</h1>
+            <h2><span id="typing"></span></h2>
+            <p class="hero-text">
+              I’m a passionate Computer Science Engineering student with a strong interest in Java, web development, problem solving, and building polished digital experiences that make an impact.
+            </p>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn">View Projects</a>
+              <a href="assets/resume.pdf" download class="btn btn-outline">Download Resume</a>
+              <button class="btn btn-outline" id="resumePreviewBtn">Preview Resume</button>
+            </div>
+            <div class="social-icons">
+              <a href="https://github.com/yourusername" target="_blank" rel="noreferrer"><i class="fab fa-github"></i></a>
+              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noreferrer"><i class="fab fa-linkedin"></i></a>
+              <a href="https://leetcode.com/yourusername" target="_blank" rel="noreferrer"><i class="fas fa-code"></i></a>
+              <a href="mailto:yourmail@gmail.com"><i class="fas fa-envelope"></i></a>
+              <a href="https://wa.me/919999999999" target="_blank" rel="noreferrer"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+
+          <div class="hero-image fade-up">
+            <div class="image-card">
+              <img src="images/PHOTO.jpg" alt="Portfolio portrait of Subha Sree" />
+            </div>
+            <div class="floating-card">
+              <h4>Open to Opportunities</h4>
+              <p>Java • Full Stack • Web Development</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#about" class="scroll-down" aria-label="Scroll to about section"><i class="fa-solid fa-angles-down"></i></a>
+      </section>
+
+      <section class="highlights">
+        <div class="container">
+          <div class="highlight-grid">
+            <article class="highlight-card fade-up">
+              <i class="fa-solid fa-bolt"></i>
+              <h3>Fast Learner</h3>
+              <p>I enjoy turning ideas into polished solutions through focused practice and continuous growth.</p>
+            </article>
+            <article class="highlight-card fade-up">
+              <i class="fa-solid fa-laptop-code"></i>
+              <h3>Creative Developer</h3>
+              <p>I blend clean code with thoughtful design to create meaningful and memorable user experiences.</p>
+            </article>
+            <article class="highlight-card fade-up">
+              <i class="fa-solid fa-users"></i>
+              <h3>Reliable Team Player</h3>
+              <p>I value collaboration, responsibility, and clear communication while contributing to shared goals.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="container">
+          <div class="section-heading fade-up">
+            <span>Who I Am</span>
+            <h2>About Me</h2>
+            <p>Bridging creativity and technology with a strong foundation in programming, teamwork, and continuous learning.</p>
+          </div>
+
+          <div class="about-content">
+            <div class="about-image fade-up">
+              <img src="images/mypic.png" alt="About illustration" />
+            </div>
+            <div class="about-text fade-up">
+              <h3>Java Enthusiast, Problem Solver, and Future Software Engineer</h3>
+              <p>I’m Subha Sree, a Computer Science Engineering student who enjoys creating responsive web solutions, building efficient Java-based applications, and turning ideas into practical experiences.</p>
+              <p>My career objective is to grow as a software engineer by contributing to impactful projects, strengthening my technical expertise, and collaborating with a team that values innovation and continuous improvement.</p>
+
+              <div class="about-grid">
+                <article class="glass-card">
+                  <h4>Career Objective</h4>
+                  <p>To build scalable, user-centric applications and grow into a professional software engineer through innovation and teamwork.</p>
+                </article>
+                <article class="glass-card">
+                  <h4>Strengths</h4>
+                  <p>Fast learner, structured thinker, detail-oriented, resilient, and a consistent communicator.</p>
+                </article>
+                <article class="glass-card">
+                  <h4>Why Hire Me?</h4>
+                  <p>I bring technical curiosity, a strong learning mindset, leadership potential, and commitment to delivering quality work.</p>
+                </article>
+              </div>
+
+              <div class="info-grid">
+                <div class="info-card"><i class="fa-solid fa-user"></i><div><h4>Name</h4><p>Subha Sree</p></div></div>
+                <div class="info-card"><i class="fa-solid fa-graduation-cap"></i><div><h4>Degree</h4><p>B.E Computer Science</p></div></div>
+                <div class="info-card"><i class="fa-solid fa-location-dot"></i><div><h4>Location</h4><p>Tamil Nadu, India</p></div></div>
+                <div class="info-card"><i class="fa-solid fa-envelope"></i><div><h4>Email</h4><p>yourmail@gmail.com</p></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="skills">
+        <div class="container">
+          <div class="section-heading fade-up">
+            <span>Technical Expertise</span>
+            <h2>Skill Roadmap</h2>
+            <p>A visual roadmap outlining my completed, ongoing, and future learning milestones.</p>
+          </div>
+
+          <div class="skill-roadmap">
+            <div class="skill-item fade-up">
+              <div class="skill-badge completed">✅ Completed</div>
+              <div class="skill-body">
+                <h3><i class="fab fa-java"></i> Java</h3>
+                <p>Core programming, object-oriented concepts, and project implementation.</p>
+              </div>
+            </div>
+            <div class="skill-item fade-up">
+              <div class="skill-badge completed">✅ Completed</div>
+              <div class="skill-body">
+                <h3><i class="fab fa-html5"></i> HTML & CSS</h3>
+                <p>Modern responsive layouts, semantic structure, and polished styling.</p>
+              </div>
+            </div>
+            <div class="skill-item fade-up">
+              <div class="skill-badge ongoing">🟡 Ongoing</div>
+              <div class="skill-body">
+                <h3><i class="fab fa-js"></i> JavaScript</h3>
+                <p>Interactive UI elements, DOM manipulation, and web logic.</p>
+              </div>
+            </div>
+            <div class="skill-item fade-up">
+              <div class="skill-badge ongoing">🟡 Ongoing</div>
+              <div class="skill-body">
+                <h3><i class="fas fa-leaf"></i> Spring Boot</h3>
+                <p>Backend development, APIs, and enterprise application practices.</p>
+              </div>
+            </div>
+            <div class="skill-item fade-up">
+              <div class="skill-badge future">🔵 Future Learning</div>
+              <div class="skill-body">
+                <h3><i class="fab fa-react"></i> React</h3>
+                <p>Next step in building modern, component-driven user interfaces.</p>
+              </div>
+            </div>
+            <div class="skill-item fade-up">
+              <div class="skill-badge future">🔵 Future Learning</div>
+              <div class="skill-body">
+                <h3><i class="fab fa-aws"></i> AWS</h3>
+                <p>Cloud deployment and scalable application hosting.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="education">
+        <div class="container">
+          <div class="section-heading fade-up">
+            <span>Learning Journey</span>
+            <h2>Education</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item fade-up">
+              <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="timeline-content">
+                <span>2022 - 2026</span>
+                <h3>B.E. Computer Science Engineering</h3>
+                <p>College Name</p>
+                <p>Location</p>
+                <p>CGPA: 8.5/10</p>
+              </div>
+            </div>
+            <div class="timeline-item fade-up">
+              <div class="timeline-icon"><i class="fa-solid fa-book"></i></div>
+              <div class="timeline-content">
+                <span>2020 - 2022</span>
+                <h3>Higher Secondary (12th)</h3>
+                <p>Computer Science</p>
+                <p>School Name</p>
+                <p>Percentage: 84%</p>
+              </div>
+            </div>
+            <div class="timeline-item fade-up">
+              <div class="timeline-icon"><i class="fa-solid fa-school"></i></div>
+              <div class="timeline-content">
+                <span>2018 - 2020</span>
+                <h3>SSLC (10th)</h3>
+                <p>School Name</p>
+                <p>Location</p>
+                <p>Percentage: 92%</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects">
+        <div class="container">
+          <div class="section-heading fade-up">
+            <span>My Work</span>
+            <h2>Projects</h2>
+            <p>Selected projects that reflect my design sense, coding skills, and curiosity for building meaningful applications.</p>
+          </div>
+
+          <div class="filter-bar fade-up">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="java">Java</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="javascript">JavaScript</button>
+            <button class="filter-btn" data-filter="jsp">JSP</button>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card fade-up" data-category="web javascript">
+              <img src="images/placeholder.svg" alt="FreshKart Farm project preview" />
+              <div class="project-overlay">
+                <h3>FreshKart Farm</h3>
+                <p>A modern and responsive farming-themed landing experience made with pure HTML, CSS, and JavaScript.</p>
+                <div class="project-tech"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+              </div>
+            </article>
+            <article class="project-card fade-up" data-category="web javascript">
+              <img src="images/placeholder.svg" alt="Self Planner project preview" />
+              <div class="project-overlay">
+                <h3>Self Planner</h3>
+                <p>A productivity-focused planner that helps users organize goals and daily tasks in a clean interface.</p>
+                <div class="project-tech"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+              </div>
+            </article>
+            <article class="project-card fade-up" data-category="web">
+              <img src="images/placeholder.svg" alt="Feane Restaurant project preview" />
+              <div class="project-overlay">
+                <h3>Feane Restaurant Website</h3>
+                <p>A polished restaurant website concept featuring elegant sections and a smooth interactive layout.</p>
+                <div class="project-tech"><span>HTML</span><span>CSS</span></div>
+                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+              </div>
+            </article>
+            <article class="project-card fade-up" data-category="java jsp">
+              <img src="images/placeholder.svg" alt="Student Management System project preview" />
+              <div class="project-overlay">
+                <h3>Student Management System</h3>
+                <p>A database-powered student records portal built using Java, JSP, and MySQL.</p>
+                <div class="project-tech"><span>Java</span><span>JSP</span><span>MySQL</span></div>
+                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a></div>
+              </div>
+            </article>
+            <article class="project-card fade-up" data-category="javascript">
+              <img src="images/placeholder.svg" alt="Tic Tac Toe game preview" />
+              <div class="project-overlay">
+                <h3>Tic Tac Toe Game</h3>
+                <p>A fun mini game built with JavaScript featuring turn-based gameplay and UI feedback.</p>
+                <div class="project-tech"><span>JS</span><span>HTML</span><span>CSS</span></div>
+                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+              </div>
+            </article>
+            <article class="project-card fade-up" data-category="javascript">
+              <img src="images/placeholder.svg" alt="Stopwatch project preview" />
+              <div class="project-overlay">
+                <h3>Stopwatch</h3>
+                <p>A sleek stopwatch app with lap timing and responsive controls built in JavaScript.</p>
+                <div class="project-tech"><span>JS</span><span>HTML</span><span>CSS</span></div>
+                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+              </div>
+            </article>
+            <article class="project-card fade-up" data-category="web javascript">
+              <img src="images/placeholder.svg" alt="Weather app preview" />
+              <div class="project-overlay">
+                <h3>Weather App</h3>
+                <p>An interactive weather app that shows live weather conditions with a polished UI.</p>
+                <div class="project-tech"><span>API</span><span>JS</span><span>CSS</span></div>
+                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+              </div>
+            </article>
+            <article class="project-card fade-up" data-category="web">
+              <img src="images/placeholder.svg" alt="Upcoming project preview" />
+              <div class="project-overlay">
+                <h3>Upcoming Project</h3>
+                <p>More exciting builds are coming soon as I continue to grow my portfolio and technical stack.</p>
+                <div class="project-tech"><span>Coming Soon</span></div>
+                <div class="project-links"><a href="#">Stay Tuned</a></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="github" class="github">
+        <div class="container">
+          <div class="section-heading fade-up">
+            <span>Open Source</span>
+            <h2>GitHub Insights</h2>
+          </div>
+          <div class="github-grid">
+            <div class="github-box fade-up">
+              <i class="fab fa-github"></i>
+              <h3>GitHub Profile</h3>
+              <p>Explore repositories, coding activity, and ongoing projects.</p>
+              <a href="https://github.com/yourusername" target="_blank" rel="noreferrer" class="btn">Visit GitHub</a>
+            </div>
+            <div class="github-box fade-up">
+              <h3>Statistics</h3>
+              <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+            </div>
+            <div class="github-box fade-up">
+              <h3>Activity Graph</h3>
+              <img src="https://github-readme-activity-graph.vercel.app/graph?username=yourusername&theme=react-dark" alt="GitHub activity graph" />
+            </div>
+            <div class="github-box fade-up">
+              <h3>Contribution Calendar</h3>
+              <img src="https://ghchart.rshah.org/yourusername" alt="GitHub contribution calendar" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="certificates">
+        <div class="container">
+          <div class="section-heading fade-up">
+            <span>Learning</span>
+            <h2>Certifications</h2>
+          </div>
+          <div class="certificate-grid">
+            <article class="certificate-card fade-up">
+              <img src="images/placeholder.svg" alt="Java certificate placeholder" />
+              <div>
+                <h3>Java Programming</h3>
+                <p>Skillrack</p>
+                <span>Jan 2025</span>
+                <a href="#" class="btn small">View Certificate</a>
+              </div>
+            </article>
+            <article class="certificate-card fade-up">
+              <img src="images/placeholder.svg" alt="SQL certificate placeholder" />
+              <div>
+                <h3>SQL Essentials</h3>
+                <p>Coursera</p>
+                <span>Mar 2025</span>
+                <a href="#" class="btn small">View Certificate</a>
+              </div>
+            </article>
+            <article class="certificate-card fade-up">
+              <img src="images/placeholder.svg" alt="Web development certificate placeholder" />
+              <div>
+                <h3>Web Development</h3>
+                <p>Udemy</p>
+                <span>Apr 2025</span>
+                <a href="#" class="btn small">View Certificate</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="container">
+          <div class="section-heading fade-up">
+            <span>Let’s Connect</span>
+            <h2>Contact Me</h2>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-links">
+              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noreferrer" class="contact-card fade-up"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a>
+              <a href="https://github.com/yourusername" target="_blank" rel="noreferrer" class="contact-card fade-up"><i class="fab fa-github"></i><span>GitHub</span></a>
+              <a href="mailto:yourmail@gmail.com" class="contact-card fade-up"><i class="fas fa-envelope"></i><span>Email</span></a>
+              <a href="https://wa.me/919999999999" target="_blank" rel="noreferrer" class="contact-card fade-up"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
+              <a href="https://leetcode.com/yourusername" target="_blank" rel="noreferrer" class="contact-card fade-up"><i class="fas fa-code"></i><span>LeetCode</span></a>
+              <a href="#" class="contact-card fade-up"><i class="fas fa-laptop-code"></i><span>HackerRank</span></a>
+              <a href="#" class="contact-card fade-up"><i class="fas fa-brain"></i><span>GeeksforGeeks</span></a>
+              <a href="assets/resume.pdf" download class="contact-card fade-up"><i class="fas fa-download"></i><span>Resume</span></a>
+            </div>
+            <form class="contact-form fade-up">
+              <input type="text" placeholder="Your Name" required />
+              <input type="email" placeholder="Your Email" required />
+              <input type="text" placeholder="Subject" />
+              <textarea rows="5" placeholder="Your Message"></textarea>
+              <button type="submit" class="btn">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <div id="resumeModal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="modal-close" id="closeModal" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+        <h3>Resume Preview</h3>
+        <p>Subha Sree | Java Developer | Web Developer | Problem Solver</p>
+        <ul>
+          <li>Strong foundation in Java, HTML, CSS, JavaScript, and SQL</li>
+          <li>Experience building responsive projects and academic applications</li>
+          <li>Leadership, presentations, teamwork, and continuous learning</li>
+        </ul>
+        <a href="assets/resume.pdf" download class="btn">Download Resume</a>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container footer-content">
+        <div>
+          <h3>Quick Links</h3>
+          <a href="index.html#home">Home</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="achievement.html">Achievements</a>
+        </div>
+        <div>
+          <h3>Social Media</h3>
+          <a href="https://github.com/yourusername" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="mailto:yourmail@gmail.com">Email</a>
+        </div>
+        <div>
+          <h3>Designed & Developed</h3>
+          <p>By Subha Sree</p>
+          <p>© 2026 Subha Sree. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
