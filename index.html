@@ -25,6 +25,8 @@
   --text-secondary: #cbd5e1;
   --card: rgba(255, 255, 255, 0.05);
   --border: rgba(255, 255, 255, 0.08);
+  --white: #f9fafb;
+  --gray: #cbd5e1;
   --radius: 26px;
   --transition: 0.4s ease;
   --shadow: 0 24px 80px rgba(0,0,0,0.24);
@@ -42,6 +44,8 @@ body.light {
   --text-secondary: #475569;
   --card: rgba(255, 255, 255, 0.9);
   --border: rgba(15, 23, 42, 0.08);
+  --white: #ffffff;
+  --gray: #64748b;
 }
 
 * {
@@ -154,6 +158,7 @@ section { padding: 100px 0; position: relative; }
   font-size: 1.05rem;
   font-weight: 700;
   letter-spacing: 0.2em;
+  color: var(--text-primary);
 }
 
 .logo span { color: var(--primary); }
@@ -171,7 +176,7 @@ section { padding: 100px 0; position: relative; }
 }
 
 .nav-menu a:hover,
-.nav-menu a.active { color: var(--white); }
+.nav-menu a.active { color: var(--primary); }
 
 .nav-icons { display: flex; align-items: center; gap: 12px; }
 
@@ -191,7 +196,7 @@ section { padding: 100px 0; position: relative; }
 .menu-btn:hover { transform: translateY(-2px); }
 
 .menu-btn { display: none; flex-direction: column; gap: 4px; }
-.menu-btn span { width: 20px; height: 2px; background: var(--white); border-radius: 999px; }
+.menu-btn span { width: 20px; height: 2px; background: var(--text-primary); border-radius: 999px; }
 
 .hero {
   min-height: 100vh;
@@ -1581,11 +1586,11 @@ section{
               <button class="btn btn-outline" id="resumePreviewBtn">Preview Resume</button>
             </div>
             <div class="social-icons">
-              <a href="https://github.com/yourusername" target="_blank" rel="noreferrer"><i class="fab fa-github"></i></a>
-              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noreferrer"><i class="fab fa-linkedin"></i></a>
-              <a href="https://leetcode.com/yourusername" target="_blank" rel="noreferrer"><i class="fas fa-code"></i></a>
-              <a href="mailto:yourmail@gmail.com"><i class="fas fa-envelope"></i></a>
-              <a href="https://wa.me/919999999999" target="_blank" rel="noreferrer"><i class="fab fa-whatsapp"></i></a>
+              <a href="https://github.com/subha-sree" target="_blank" rel="noreferrer"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/subha-sree-murugan-3456b6295/" target="_blank" rel="noreferrer"><i class="fab fa-linkedin"></i></a>
+              <a href="https://leetcode.com/u/subha_sree_murugan/" target="_blank" rel="noreferrer"><i class="fas fa-code"></i></a>
+              <a href="mailto:msubhasreecse145@gmail.com"><i class="fas fa-envelope"></i></a>
+              <a href="https://wa.me/919514286018" target="_blank" rel="noreferrer"><i class="fab fa-whatsapp"></i></a>
             </div>
           </div>
 
@@ -1640,28 +1645,28 @@ section{
             <div class="about-text fade-up">
               <h3>Java Enthusiast, Problem Solver, and Future Software Engineer</h3>
               <p>I’m Subha Sree, a Computer Science Engineering student who enjoys creating responsive web solutions, building efficient Java-based applications, and turning ideas into practical experiences.</p>
-              <p>My career objective is to grow as a software engineer by contributing to impactful projects, strengthening my technical expertise, and collaborating with a team that values innovation and continuous improvement.</p>
+              <p>My objective is to grow as a software engineer by building impactful applications, strengthening my technical expertise in Java, web development, and problem-solving, and contributing meaningfully to team success.</p>
 
               <div class="about-grid">
                 <article class="glass-card">
                   <h4>Career Objective</h4>
-                  <p>To build scalable, user-centric applications and grow into a professional software engineer through innovation and teamwork.</p>
+                  <p>To become a skilled software engineer by creating user-focused applications, learning continuously, and contributing to innovative projects.</p>
                 </article>
                 <article class="glass-card">
                   <h4>Strengths</h4>
                   <p>Fast learner, structured thinker, detail-oriented, resilient, and a consistent communicator.</p>
                 </article>
                 <article class="glass-card">
-                  <h4>Why Hire Me?</h4>
-                  <p>I bring technical curiosity, a strong learning mindset, leadership potential, and commitment to delivering quality work.</p>
+                  <h4>Schooling</h4>
+                  <p>Completed school education with a strong academic foundation in science and mathematics, which shaped my analytical thinking and interest in technology.</p>
                 </article>
               </div>
 
               <div class="info-grid">
-                <div class="info-card"><i class="fa-solid fa-user"></i><div><h4>Name</h4><p>Subha Sree</p></div></div>
-                <div class="info-card"><i class="fa-solid fa-graduation-cap"></i><div><h4>Degree</h4><p>B.E Computer Science</p></div></div>
+                <div class="info-card"><i class="fa-solid fa-user"></i><div><h4>Name</h4><p>Subha Sree M</p></div></div>
+                <div class="info-card"><i class="fa-solid fa-graduation-cap"></i><div><h4>Degree</h4><p>B.E. Computer Science</p></div></div>
                 <div class="info-card"><i class="fa-solid fa-location-dot"></i><div><h4>Location</h4><p>Tamil Nadu, India</p></div></div>
-                <div class="info-card"><i class="fa-solid fa-envelope"></i><div><h4>Email</h4><p>yourmail@gmail.com</p></div></div>
+                <div class="info-card"><i class="fa-solid fa-envelope"></i><div><h4>Email</h4><p>msubhasreecse145@gmail.com</p></div></div>
               </div>
             </div>
           </div>
@@ -1701,15 +1706,15 @@ section{
             <div class="skill-item fade-up">
               <div class="skill-badge ongoing">🟡 Ongoing</div>
               <div class="skill-body">
-                <h3><i class="fas fa-leaf"></i> Spring Boot</h3>
-                <p>Backend APIs, REST services, and enterprise workflow integration.</p>
+                <h3><i class="fab fa-react"></i> React</h3>
+                <p>Component-driven UI, frontend architecture, and scalable web apps.</p>
               </div>
             </div>
             <div class="skill-item fade-up">
               <div class="skill-badge future">🔵 Future Learning</div>
               <div class="skill-body">
-                <h3><i class="fab fa-react"></i> React</h3>
-                <p>Component-driven UI, frontend architecture, and scalable web apps.</p>
+                <h3><i class="fas fa-leaf"></i> Spring Boot</h3>
+                <p>Backend APIs, REST services, and enterprise workflow integration.</p>
               </div>
             </div>
             <div class="skill-item fade-up">
@@ -1842,19 +1847,11 @@ section{
               <i class="fab fa-github"></i>
               <h3>GitHub Profile</h3>
               <p>Explore repositories, coding activity, and ongoing projects.</p>
-              <a href="https://github.com/yourusername" target="_blank" rel="noreferrer" class="btn">Visit GitHub</a>
+              <a href="https://github.com/subha-sree" target="_blank" rel="noreferrer" class="btn">Visit GitHub</a>
             </div>
             <div class="github-box fade-up">
               <h3>Statistics</h3>
-              <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-            </div>
-            <div class="github-box fade-up">
-              <h3>Activity Graph</h3>
-              <img src="https://github-readme-activity-graph.vercel.app/graph?username=yourusername&theme=react-dark" alt="GitHub activity graph" />
-            </div>
-            <div class="github-box fade-up">
-              <h3>Contribution Calendar</h3>
-              <img src="https://ghchart.rshah.org/yourusername" alt="GitHub contribution calendar" />
+              <img src="https://github-readme-stats.vercel.app/api?username=subha-sree&show_icons=true&theme=tokyonight" alt="GitHub stats" />
             </div>
           </div>
         </div>
@@ -1906,13 +1903,12 @@ section{
           </div>
           <div class="contact-grid">
             <div class="contact-links">
-              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noreferrer" class="contact-card fade-up"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a>
-              <a href="https://github.com/yourusername" target="_blank" rel="noreferrer" class="contact-card fade-up"><i class="fab fa-github"></i><span>GitHub</span></a>
-              <a href="mailto:yourmail@gmail.com" class="contact-card fade-up"><i class="fas fa-envelope"></i><span>Email</span></a>
-              <a href="https://wa.me/919999999999" target="_blank" rel="noreferrer" class="contact-card fade-up"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
-              <a href="https://leetcode.com/yourusername" target="_blank" rel="noreferrer" class="contact-card fade-up"><i class="fas fa-code"></i><span>LeetCode</span></a>
-              <a href="#" class="contact-card fade-up"><i class="fas fa-laptop-code"></i><span>HackerRank</span></a>
-              <a href="#" class="contact-card fade-up"><i class="fas fa-brain"></i><span>GeeksforGeeks</span></a>
+              <a href="https://www.linkedin.com/in/subha-sree-murugan-3456b6295/" target="_blank" rel="noreferrer" class="contact-card fade-up"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a>
+              <a href="https://github.com/subha-sree" target="_blank" rel="noreferrer" class="contact-card fade-up"><i class="fab fa-github"></i><span>GitHub</span></a>
+              <a href="mailto:msubhasreecse145@gmail.com" class="contact-card fade-up"><i class="fas fa-envelope"></i><span>Email</span></a>
+              <a href="https://wa.me/919514286018" target="_blank" rel="noreferrer" class="contact-card fade-up"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
+              <a href="https://leetcode.com/u/subha_sree_murugan/" target="_blank" rel="noreferrer" class="contact-card fade-up"><i class="fas fa-code"></i><span>LeetCode</span></a>
+              <a href="https://www.geeksforgeeks.org/" target="_blank" rel="noreferrer" class="contact-card fade-up"><i class="fas fa-brain"></i><span>GeeksforGeeks</span></a>
               <a href="assets/resume.pdf" download class="contact-card fade-up"><i class="fas fa-download"></i><span>Resume</span></a>
             </div>
             <form class="contact-form fade-up">
@@ -1953,9 +1949,9 @@ section{
         </div>
         <div>
           <h3>Social Media</h3>
-          <a href="https://github.com/yourusername" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="mailto:yourmail@gmail.com">Email</a>
+          <a href="https://github.com/subha-sree" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/subha-sree-murugan-3456b6295/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="mailto:msubhasreecse145@gmail.com">Email</a>
         </div>
         <div>
           <h3>Designed & Developed</h3>
