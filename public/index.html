@@ -8,7 +8,8 @@
     <meta name="description" content="Professional portfolio of Subha Sree, showcasing skills, education, projects, leadership, and achievements." />
     <meta name="keywords" content="Subha Sree, Portfolio, Java Developer, Web Developer, Resume, Projects" />
     <meta name="author" content="Subha Sree" />
-     <link rel="icon" href="images/java_logo.png" type="image/png" />
+     <link rel="icon" href="images/ss.svg" type="image/png" sizes="32x32" />
+    <link rel="shortcut icon" href="images/java_logo.png" type="image/png" sizes="32x32" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -327,8 +328,8 @@ body.light #header {
 }
 .floating-card {
   position: absolute;
-  bottom: -90px;
-  left: 40px;
+  bottom: -10 0px;
+  left: 66px;
   background: rgba(255,255,255,0.08);
   border: 1px solid rgba(255,255,255,0.12);
   color: var(--text-primary);
@@ -511,25 +512,32 @@ body.light #header {
 .skill-item {
   position: relative;
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 18px;
-  padding: 22px;
+  justify-items: center;
+  text-align: center;
+  gap: 20px;
+  padding: 28px 24px;
   background: var(--card);
   border: 1px solid var(--border);
-  border-radius: 28px;
+  border-radius: 32px;
   box-shadow: var(--shadow);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.skill-item:hover {
+  transform: translateY(-6px);
+  border-color: rgba(37,99,235,0.55);
 }
 .skill-item::before {
   display: none;
 }
 .skill-badge {
-  padding: 10px 16px;
+  padding: 8px 16px;
   border-radius: 999px;
   display: inline-flex;
   align-items: center;
-  font-size: 0.9rem;
+  justify-content: center;
+  font-size: 0.85rem;
   font-weight: 700;
-  border: 1px solid rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.12);
 }
 
 .skill-badge.completed { background: rgba(16,185,129,0.18); color: #a7f3d0; }
@@ -539,18 +547,85 @@ body.light #header {
   padding: 0;
   background: transparent;
   border: none;
-}
-.skill-body h3 {
-  margin-bottom: 10px;
-  display: flex;
-  gap: 12px;
+  display: grid;
+  gap: 18px;
   align-items: center;
-  font-size: 1.15rem;
+  justify-items: center;
+}
+.skill-logo {
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+  padding: 12px;
+  border-radius: 24px;
+  background: rgba(255,255,255,0.05);
+}
+.skill-logo i,
+.skill-logo img {
+  width: 86px;
+  height: 86px;
+}
+.skill-logo i {
+  font-size: 4rem;
+}
+.skill-logo img {
+  object-fit: contain;
+}
+.skill-logo.skill-html5 {
+  background: rgba(227,79,38,0.12);
+}
+.skill-logo.skill-html5 i {
+  color: #E34F26;
+}
+.skill-logo.skill-css3 {
+  background: rgba(21,114,182,0.12);
+}
+.skill-logo.skill-css3 i {
+  color: #1572B6;
+}
+.skill-logo.skill-javascript {
+  background: rgba(247,223,30,0.15);
+}
+.skill-logo.skill-javascript i {
+  color: #F7DF1E;
+}
+.skill-logo.skill-react {
+  background: rgba(97,218,251,0.16);
+}
+.skill-logo.skill-react i {
+  color: #61DAFB;
+}
+.skill-logo.skill-bootstrap {
+  background: rgba(120,74,255,0.12);
+}
+.skill-logo.skill-bootstrap i {
+  color: #7952B3;
+}
+.skill-logo.skill-java {
+  background: rgba(218,85,0,0.12);
+}
+.skill-logo.skill-java img {
+  filter: saturate(1.1);
+}
+.skill-logo.skill-sql {
+  background: rgba(0,117,143,0.12);
+}
+.skill-logo.skill-sql i {
+  color: #00758F;
+}
+.skill-logo.skill-spring {
+  background: rgba(109,179,63,0.12);
+}
+.skill-logo.skill-spring i {
+  color: #6DB33F;
+}
+.skill-title {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 700;
 }
 .skill-body p {
-  color: var(--gray);
-  margin: 0;
-  line-height: 1.65;
+  display: none;
 }
 
 .timeline { display: grid; gap: 18px; }
@@ -579,33 +654,32 @@ body.light #header {
 }
 .filter-btn.active { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; }
 
-.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
-.project-card { overflow: hidden; position: relative; }
-.project-card img { height: 220px; object-fit: cover; transition: transform 0.5s ease; }
+.project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; }
+.project-card { overflow: hidden; position: relative; display: grid; grid-template-rows: auto 1fr; min-height: 360px; border-radius: 28px; background: var(--card); border: 1px solid var(--border); }
+.project-card img { width: 100%; height: 260px; object-fit: cover; transition: transform 0.5s ease; display: block; }
 .project-card:hover img { transform: scale(1.06); }
-.project-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(6,8,22,0.05), rgba(6,8,22,0.9));
-  color: white;
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  justify-content: end;
-  gap: 10px;
-  opacity: 0;
-  transition: opacity 0.35s ease;
-}
-.project-card:hover .project-overlay { opacity: 1; }
+.project-content { padding: 24px; display: grid; gap: 14px; }
+.project-content h3 { margin: 0; font-size: 1.28rem; }
+.project-content p { margin: 0; color: var(--gray); line-height: 1.7; }
 .project-tech { display: flex; flex-wrap: wrap; gap: 8px; }
 .project-tech span {
   padding: 6px 10px;
   border-radius: 999px;
-  background: rgba(255,255,255,0.16);
-  font-size: 0.8rem;
+  background: rgba(255,255,255,0.08);
+  color: var(--text-primary);
+  font-size: 0.82rem;
 }
 .project-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
-.project-links a { color: white; font-weight: 600; }
+.project-links a {
+  color: var(--text-primary);
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.06);
+  transition: background var(--transition), transform var(--transition);
+}
+.project-links a:hover { background: rgba(255,255,255,0.12); transform: translateY(-2px); }
+.project-overlay { display: none; }
 
 
 .certificate-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
@@ -1866,59 +1940,62 @@ section{
 
           <div class="skill-roadmap">
             <div class="skill-item fade-up">
-              <div class="skill-badge completed">✅ Completed</div>
               <div class="skill-body">
-                <h3><i class="fab fa-java"></i> Java Programming</h3>
-                <p>Core Java, object-oriented programming, and problem-solving fundamentals.</p>
+                <div class="skill-logo skill-html5"><i class="fab fa-html5"></i></div>
+                <span class="skill-title">HTML5</span>
+                <div class="skill-badge completed">✅ Completed</div>
               </div>
             </div>
             <div class="skill-item fade-up">
-              <div class="skill-badge completed">✅ Completed</div>
               <div class="skill-body">
-                <h3><i class="fab fa-html5"></i> HTML5 & CSS3</h3>
-                <p>Responsive web design, modern layout structure, and polished UI development.</p>
+                <div class="skill-logo skill-css3"><i class="fab fa-css3-alt"></i></div>
+                <span class="skill-title">CSS3</span>
+                <div class="skill-badge completed">✅ Completed</div>
               </div>
             </div>
-           
             <div class="skill-item fade-up">
-              <div class="skill-badge completed">✅ Completed</div>
               <div class="skill-body">
-                <h3><i class="fab fa-js"></i> JavaScript</h3>
-                <p>Interactive frontend development, DOM logic, and user-focused web behavior.</p>
+                <div class="skill-logo skill-javascript"><i class="fab fa-js"></i></div>
+                <span class="skill-title">JavaScript</span>
+                <div class="skill-badge completed">✅ Completed</div>
               </div>
-              
             </div>
-           
             <div class="skill-item fade-up">
-              <div class="skill-badge completed">✅ Completed</div>
               <div class="skill-body">
-              <h3><i class="fab fa-bootstrap"></i> Bootstrap</h3>
-    <p>Built responsive, mobile-first websites using Bootstrap's grid system, components, and utility classes.</p>
-  
+                <div class="skill-logo skill-react"><i class="fab fa-react"></i></div>
+                <span class="skill-title">ReactJS</span>
+                <div class="skill-badge completed">✅ Completed</div>
               </div>
             </div>
-            
-              
-              <div class="skill-item fade-up">
-  <div class="skill-badge future">🔵 Future</div>
-  <div class="skill-body">
-    <h3><i class="fab fa-node-js"></i> Node.js</h3>
-    <p>Planning to learn backend development with Node.js to build scalable server-side applications and RESTful services.</p>
-  </div>
-</div>
-
-
-
-<!-- REST API -->
-<div class="skill-item fade-up">
-  <div class="skill-badge future">🔵 Future</div>
-  <div class="skill-body">
-    <h3><i class="fa-solid fa-plug"></i> REST API</h3>
-    <p>Looking forward to mastering REST API design, integration, authentication, and seamless client-server communication.</p>
-  </div>
-</div>
-           
-             
+            <div class="skill-item fade-up">
+              <div class="skill-body">
+                <div class="skill-logo skill-bootstrap"><i class="fab fa-bootstrap"></i></div>
+                <span class="skill-title">Bootstrap</span>
+                <div class="skill-badge completed">✅ Completed</div>
+              </div>
+            </div>
+            <div class="skill-item fade-up">
+              <div class="skill-body">
+                <div class="skill-logo skill-java"><img src="images/java_logo.png" alt="Java logo" /></div>
+                <span class="skill-title">Java</span>
+                <div class="skill-badge completed">✅ Completed</div>
+              </div>
+            </div>
+            <div class="skill-item fade-up">
+              <div class="skill-body">
+                <div class="skill-logo skill-sql"><i class="fa-solid fa-database"></i></div>
+                <span class="skill-title">SQL</span>
+                <div class="skill-badge completed">✅ Completed</div>
+              </div>
+            </div>
+            <div class="skill-item fade-up">
+              <div class="skill-body">
+                <div class="skill-logo skill-spring"><i class="fa-solid fa-seedling"></i></div>
+                <span class="skill-title">Spring Boot</span>
+                <div class="skill-badge ongoing">⏳ Ongoing</div>
+              </div>
+            </div>
+          </div>
 
           <div class="about-grid" style="margin-top:40px;">
             <article class="glass-card fade-up">
@@ -1955,71 +2032,79 @@ section{
 
           <div class="project-grid">
             <article class="project-card fade-up" data-category="web javascript">
-              <img src="images/placeholder.svg" alt="FreshKart Farm project preview" />
-              <div class="project-overlay">
+              <img src="images/Feane.png" alt="Feane project preview" />
+              <div class="project-content">
+                <h3>Feane</h3>
+                <p>A polished web experience built with HTML, CSS, and JavaScript. Feane showcases modern design, responsive layouts, and interactive UI elements for a professional website presentation.</p>
+                <div class="project-tech">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>JavaScript</span>
+                  <span>Responsive Design</span>
+                </div>
+                <div class="project-links">
+                  <a href="YOUR_GITHUB_LINK" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                  <a href="YOUR_DEMO_LINK" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card fade-up" data-category="web javascript">
+              <img src="images/Freshkart-Farm.png" alt="FreshKart Farm project preview" />
+              <div class="project-content">
                 <h3>FreshKart Farm</h3>
-                <p>A modern and responsive farming-themed landing experience made with pure HTML, CSS, and JavaScript.</p>
-                <div class="project-tech"><span>HTML</span><span>CSS</span><span>JS</span></div>
-                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+                <p>A full-stack farming e-commerce web application developed using HTML, CSS, JavaScript, Node.js, and MySQL. It provides a responsive user interface, product management, database integration, and efficient backend services for managing fresh farm products.</p>
+                <div class="project-tech">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>JavaScript</span>
+                  <span>Node.js</span>
+                  <span>MySQL</span>
+                </div>
+                <div class="project-links">
+                  <a href="YOUR_GITHUB_LINK" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                  <a href="YOUR_DEMO_LINK" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                </div>
               </div>
             </article>
             <article class="project-card fade-up" data-category="web javascript">
-              <img src="images/placeholder.svg" alt="Self Planner project preview" />
-              <div class="project-overlay">
-                <h3>Self Planner</h3>
-                <p>A productivity-focused planner that helps users organize goals and daily tasks in a clean interface.</p>
-                <div class="project-tech"><span>HTML</span><span>CSS</span><span>JS</span></div>
-                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
-              </div>
-            </article>
-            <article class="project-card fade-up" data-category="web">
-              <img src="images/placeholder.svg" alt="Feane Restaurant project preview" />
-              <div class="project-overlay">
-                <h3>Feane Restaurant Website</h3>
-                <p>A polished restaurant website concept featuring elegant sections and a smooth interactive layout.</p>
-                <div class="project-tech"><span>HTML</span><span>CSS</span></div>
-                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
-              </div>
-            </article>
-            <article class="project-card fade-up" data-category="java jsp">
-              <img src="images/placeholder.svg" alt="Student Management System project preview" />
-              <div class="project-overlay">
-                <h3>Student Management System</h3>
-                <p>A database-powered student records portal built using Java, JSP, and MySQL.</p>
-                <div class="project-tech"><span>Java</span><span>JSP</span><span>MySQL</span></div>
-                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a></div>
+              <img src="images/Jsp_user.png" alt="JSP User Registration System project preview" />
+              <div class="project-content">
+                <h3>JSP User Registration System</h3>
+                <p>A Java-based user registration and management system developed using JSP, Servlets, JDBC, and MySQL. The application provides secure user registration, login authentication, database connectivity, and efficient user data management with a simple web interface.</p>
+                <div class="project-tech">
+                  <span>Java</span>
+                  <span>JSP</span>
+                  <span>Servlet</span>
+                  <span>JDBC</span>
+                  <span>MySQL</span>
+                  <span>HTML</span>
+                  <span>CSS</span>
+                </div>
+                <div class="project-links">
+                  <a href="YOUR_GITHUB_LINK" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                  <a href="YOUR_DEMO_LINK" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                </div>
               </div>
             </article>
             <article class="project-card fade-up" data-category="javascript">
-              <img src="images/placeholder.svg" alt="Tic Tac Toe game preview" />
-              <div class="project-overlay">
-                <h3>Tic Tac Toe Game</h3>
-                <p>A fun mini game built with JavaScript featuring turn-based gameplay and UI feedback.</p>
-                <div class="project-tech"><span>JS</span><span>HTML</span><span>CSS</span></div>
-                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
-              </div>
-            </article>
-            <article class="project-card fade-up" data-category="javascript">
-              <img src="images/placeholder.svg" alt="Stopwatch project preview" />
-              <div class="project-overlay">
-                <h3>Stopwatch</h3>
-                <p>A sleek stopwatch app with lap timing and responsive controls built in JavaScript.</p>
-                <div class="project-tech"><span>JS</span><span>HTML</span><span>CSS</span></div>
-                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
-              </div>
-            </article>
-            <article class="project-card fade-up" data-category="web javascript">
-              <img src="images/placeholder.svg" alt="Weather app preview" />
-              <div class="project-overlay">
-                <h3>Weather App</h3>
-                <p>An interactive weather app that shows live weather conditions with a polished UI.</p>
-                <div class="project-tech"><span>API</span><span>JS</span><span>CSS</span></div>
-                <div class="project-links"><a href="#"><i class="fab fa-github"></i> GitHub</a><a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+              <img src="images/Jackora.png" alt="Jackora project preview" />
+              <div class="project-content">
+                <h3>Jackora</h3>
+                <p>A modern jackfruit-based beverage and product showcase platform built using React.js. The application features a responsive UI, interactive product displays, smooth animations, and a scalable backend structure for managing product information.</p>
+                <div class="project-tech">
+                  <span>React.js</span>
+                  <span>JavaScript</span>
+                  <span>CSS</span>
+                </div>
+                <div class="project-links">
+                  <a href="YOUR_GITHUB_LINK" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                  <a href="YOUR_DEMO_LINK" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                </div>
               </div>
             </article>
             <article class="project-card fade-up" data-category="web">
               <img src="images/placeholder.svg" alt="Upcoming project preview" />
-              <div class="project-overlay">
+              <div class="project-content">
                 <h3>Upcoming Project</h3>
                 <p>More exciting builds are coming soon as I continue to grow my portfolio and technical stack.</p>
                 <div class="project-tech"><span>Coming Soon</span></div>
@@ -2166,6 +2251,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const closeModal = document.getElementById('closeModal');
   const typingElement = document.getElementById('typing');
   const sections = document.querySelectorAll('section[id]');
+  const scrollLinks = document.querySelectorAll('a[href^="#"]');
   const revealElements = document.querySelectorAll('.fade-up');
   const counters = document.querySelectorAll('.counter');
   const filterButtons = document.querySelectorAll('.filter-btn');
@@ -2290,6 +2376,21 @@ document.addEventListener('DOMContentLoaded', () => {
   updateActiveNav();
   handleProgress();
   toggleBackToTop();
+
+  scrollLinks.forEach((link) => {
+    link.addEventListener('click', (event) => {
+      const href = link.getAttribute('href');
+      if (!href || !href.startsWith('#') || href === '#') return;
+      const targetSection = document.querySelector(href);
+      if (targetSection) {
+        event.preventDefault();
+        const headerHeight = header?.offsetHeight || 0;
+        const offset = 24;
+        const targetPosition = targetSection.offsetTop - headerHeight - offset;
+        window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+      }
+    });
+  });
 
   window.addEventListener('scroll', () => {
     revealOnScroll();
